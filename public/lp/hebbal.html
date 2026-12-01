@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stance Health Hebbal – Assessment-Led Physiotherapy Coming Soon</title>
+<meta name="description" content="Stance Health is coming to Hebbal, Bengaluru. Join the waitlist for objective movement assessments, expert physiotherapy and personalised recovery plans.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --yellow: #cdfe71;
+  --navy: #132644;
+  --navy-dark: #0c1b30;
+  --navy-mid: #1a3358;
+  --text-muted: #9ca3af;
+  --font-heading: 'Unbounded', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  font-family: var(--font-body);
+  font-weight: 500;
+  background: var(--navy);
+  color: rgba(255,255,255,0.75);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: 700; color: #fff; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--yellow); text-decoration: none; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+.container-lg { max-width: 1280px; margin: 0 auto; padding: 0 1rem; }
+@media (min-width: 640px) { .container, .container-lg { padding: 0 1.5rem; } }
+@media (min-width: 1024px) { .container, .container-lg { padding: 0 2rem; } }
+
+.text-yellow { color: var(--yellow); }
+.bg-navy { background: var(--navy); }
+.bg-dark { background: var(--navy-dark); }
+
+.btn-primary {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 0.75rem 2rem;
+  background: #fff; color: var(--navy);
+  font-family: var(--font-body); font-weight: 700; font-size: 0.875rem;
+  border-radius: 9999px; border: none; cursor: pointer;
+  transition: background 0.25s, color 0.25s, transform 0.2s;
+  text-decoration: none;
+}
+.btn-primary:hover { background: var(--yellow); color: var(--navy); transform: translateY(-1px); }
+
+.btn-outline {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 0.75rem 2rem;
+  background: transparent; color: var(--yellow);
+  font-family: var(--font-body); font-weight: 700; font-size: 0.875rem;
+  border-radius: 9999px; border: 2px solid var(--yellow); cursor: pointer;
+  transition: background 0.25s, color 0.25s, transform 0.2s;
+  text-decoration: none;
+}
+.btn-outline:hover { background: var(--yellow); color: var(--navy); transform: translateY(-1px); }
+
+.section { padding: 5rem 0; }
+@media (max-width: 640px) { .section { padding: 3.5rem 0; } }
+
+.section-title {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+}
+.section-title span { color: var(--yellow); }
+
+.eyebrow {
+  font-size: 0.75rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 2px;
+  color: var(--yellow); margin-bottom: 1rem;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(19, 38, 68, 0.92); backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  padding: 0.875rem 0;
+}
+.navbar .container { display: flex; align-items: center; justify-content: space-between; }
+.navbar-logo img { height: 36px; width: auto; display: block; }
+.footer-logo { display: inline-block; margin-bottom: 1rem; }
+.footer-logo img { height: 40px; width: auto; display: block; }
+.navbar-cta .btn-primary { padding: 0.5rem 1.25rem; font-size: 0.8rem; }
+
+/* Navbar links (matches stance.health) */
+.nav-wrap { gap: 1.5rem; }
+.nav-menu { display: flex; align-items: center; gap: 2rem; }
+.nav-links { list-style: none; display: flex; align-items: center; gap: 1.75rem; }
+.nav-links > li > a, .nav-more-btn {
+  color: rgba(255,255,255,0.85); font-family: var(--font-body); font-weight: 600; font-size: 0.95rem;
+  background: none; border: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.5rem 0;
+  transition: color 0.2s;
+}
+.nav-links > li > a:hover, .nav-more-btn:hover, .nav-more-btn[aria-expanded="true"] { color: var(--yellow); }
+.nav-links a:focus-visible, .nav-more-btn:focus-visible, .nav-toggle:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; border-radius: 4px; }
+.nav-more { position: relative; }
+.nav-more-btn svg { transition: transform 0.2s; }
+.nav-more-btn[aria-expanded="true"] svg { transform: rotate(180deg); }
+.nav-more-list {
+  list-style: none; position: absolute; top: calc(100% + 0.5rem); right: 0; min-width: 200px;
+  background: var(--navy-mid); border: 1px solid rgba(255,255,255,0.08); border-radius: 1rem; padding: 0.5rem;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.35); display: none;
+}
+.nav-more-list.open { display: block; }
+.nav-more-list a { display: block; padding: 0.6rem 0.875rem; border-radius: 0.6rem; color: rgba(255,255,255,0.85); font-weight: 600; font-size: 0.9rem; }
+.nav-more-list a:hover { background: rgba(255,255,255,0.06); color: var(--yellow); }
+.nav-toggle { display: none; background: none; border: 0; color: #fff; cursor: pointer; padding: 0.5rem; min-width: 44px; min-height: 44px; }
+@media (max-width: 960px) {
+  .nav-toggle { display: inline-flex; align-items: center; justify-content: center; margin-left: auto; }
+  .nav-menu {
+    position: absolute; top: 100%; left: 0; right: 0; display: none;
+    flex-direction: column; align-items: stretch; gap: 1rem;
+    background: var(--navy); border-bottom: 1px solid rgba(255,255,255,0.08); padding: 1rem 1.5rem 1.5rem;
+    max-height: calc(100vh - 64px); overflow-y: auto;
+  }
+  .nav-menu.open { display: flex; }
+  .nav-links { flex-direction: column; align-items: stretch; gap: 0; }
+  .nav-links > li > a, .nav-more-btn { width: 100%; padding: 0.8rem 0; min-height: 44px; justify-content: space-between; }
+  .nav-more-list { position: static; box-shadow: none; background: transparent; border: 0; padding: 0 0 0 0.75rem; }
+  .navbar-cta .btn-primary { width: 100%; padding: 0.75rem 1.25rem; font-size: 0.9rem; }
+}
+
+/* Hero with video */
+.hero {
+  position: relative; min-height: 100vh;
+  display: flex; align-items: flex-end;
+  overflow: hidden; padding-top: 80px;
+}
+.hero-video {
+  position: absolute; inset: 0; z-index: 0;
+}
+.hero-video video {
+  width: 100%; height: 100%; object-fit: cover;
+}
+.hero-overlay {
+  position: absolute; inset: 0; z-index: 1;
+  background: rgba(27, 36, 64, 0.55);
+}
+.hero-gradient {
+  position: absolute; inset: 0; z-index: 2;
+  background: linear-gradient(to top, rgba(12, 27, 48, 0.85), rgba(12, 27, 48, 0) 45%);
+}
+.hero > .container-lg { width: 100%; }
+.hero-inner {
+  position: relative; z-index: 3;
+  padding: 3rem 0 3rem;
+}
+@media (min-width: 1024px) { .hero-inner { padding: 4rem 0 4.5rem; } }
+.hero-content h1 {
+  font-size: clamp(2.5rem, 6vw, 60px);
+  line-height: 1.05; margin-bottom: 1.75rem;
+}
+.hero-content h1 span { color: var(--yellow); display: block; }
+.hero-content h1 span.h1-seg { display: inline; color: #fff; white-space: nowrap; }
+.hero-content h1 span.h1-hl { color: var(--yellow); }
+.hero-content h1 .br-m { display: none; }
+@media (min-width: 900px) {
+  .hero-content h1 { font-size: clamp(2.5rem, 4.4vw, 60px); }
+}
+@media (max-width: 599px) {
+  .hero-content h1 { font-size: clamp(1.9rem, 9vw, 2.5rem); line-height: 1.1; margin-bottom: 1.5rem; }
+  .hero-content h1 .br-m { display: inline; }
+  .hero-content h1 .br-d { display: none; }
+}
+.hero-cta { display: inline-block; margin-bottom: 2.25rem; }
+
+/* Hero trust badges */
+.hero-trust { margin-top: 0; }
+.hero-trust-label {
+  font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: rgba(255,255,255,0.65); margin-bottom: 0.875rem; line-height: 1.4;
+}
+.hero-trust-list { list-style: none; display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; }
+.hero-trust-list li { display: flex; align-items: center; gap: 0.5rem; font-weight: 600; font-size: 1rem; color: #fff; line-height: 1.3; }
+.hero-trust-list svg { flex-shrink: 0; width: 18px; height: 18px; color: var(--yellow); }
+@media (max-width: 559px) {
+  .hero-trust-list { flex-direction: column; gap: 0.75rem; }
+  .hero-trust-list li { font-size: 0.95rem; }
+}
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+/* Waitlist Form */
+.waitlist-card {
+  background: rgba(26, 51, 88, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 1.25rem;
+  padding: 2rem 1.75rem;
+}
+.waitlist-card h3 { font-size: 1.25rem; margin-bottom: 0.375rem; }
+.waitlist-card .sub {
+  font-size: 0.875rem; color: rgba(255,255,255,0.5);
+  margin-bottom: 1.5rem; line-height: 1.5;
+}
+.form-group { margin-bottom: 1rem; }
+.form-group label {
+  display: block; font-size: 0.75rem; font-weight: 600;
+  color: rgba(255,255,255,0.6); margin-bottom: 0.375rem;
+  letter-spacing: 0.03em;
+}
+.form-group input {
+  width: 100%; padding: 0.75rem 1rem;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 0.75rem; color: #fff;
+  font-family: var(--font-body); font-size: 0.9rem; font-weight: 500;
+  outline: none; transition: border-color 0.2s;
+}
+.form-group input::placeholder { color: rgba(255,255,255,0.3); }
+.form-group input:focus { border-color: var(--yellow); }
+.form-group .error-msg {
+  font-size: 0.75rem; color: #f87171; margin-top: 0.25rem; display: none;
+}
+.form-group.has-error input { border-color: #f87171; }
+.form-group.has-error .error-msg { display: block; }
+
+.form-submit {
+  width: 100%; padding: 0.875rem;
+  background: var(--yellow); color: var(--navy);
+  font-family: var(--font-body); font-weight: 700; font-size: 0.9rem;
+  border: none; border-radius: 9999px; cursor: pointer;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.form-submit:hover { opacity: 0.92; transform: translateY(-1px); }
+.form-submit:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+.form-success { display: none; text-align: center; padding: 1.5rem 0; }
+.form-success .check-icon {
+  width: 48px; height: 48px; margin: 0 auto 1rem;
+  background: rgba(205,254,113,0.15); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+.form-success h4 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+.form-success p { font-size: 0.85rem; color: rgba(255,255,255,0.5); }
+.form-error-global {
+  display: none; padding: 0.75rem 1rem; margin-bottom: 1rem;
+  background: rgba(248,113,113,0.1); border: 1px solid rgba(248,113,113,0.3);
+  border-radius: 0.75rem; font-size: 0.8rem; color: #fca5a5;
+}
+
+/* Waitlist section */
+.waitlist-sec.section { padding: 3.5rem 0; }
+.waitlist-wrap { display: grid; grid-template-columns: 1fr; gap: 1.75rem; align-items: center; }
+@media (min-width: 1024px) { .waitlist-wrap { grid-template-columns: 1fr 1.45fr; gap: 3rem; } }
+.waitlist-copy .section-title { margin-bottom: 0.75rem; text-align: left; }
+.waitlist-copy p { color: rgba(255,255,255,0.75); line-height: 1.6; max-width: 460px; }
+.waitlist-card--inline { padding: 1.5rem; }
+.waitlist-card--inline #waitlistForm { display: grid; grid-template-columns: 1fr; gap: 0 1rem; align-items: start; }
+@media (min-width: 720px) {
+  .waitlist-card--inline #waitlistForm { grid-template-columns: 1fr 1fr auto; }
+  .waitlist-card--inline .form-group { margin-bottom: 0; }
+  .waitlist-card--inline .form-submit { width: auto; padding: 0.75rem 1.75rem; min-height: 46px; margin-top: 1.5rem; white-space: nowrap; }
+}
+.waitlist-card--inline .form-success { padding: 0.5rem 0; }
+
+/* Assessment Tools */
+.tools-eyebrow { text-align: center; margin-bottom: 1.25rem; }
+.tool-tabs {
+  display: flex; gap: 0.5rem; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x proximity; scrollbar-width: none;
+  margin: 0 -1rem 2rem; padding: 0.25rem 1rem;
+}
+.tool-tabs::-webkit-scrollbar { display: none; }
+.tool-tab {
+  flex: 0 0 auto; scroll-snap-align: center; min-height: 48px;
+  display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+  padding: 0.75rem 1.1rem; border-radius: 999px; white-space: nowrap;
+  border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.03);
+  font: 600 0.8rem var(--font-body); color: #fff; cursor: pointer;
+  transition: all 0.25s; -webkit-tap-highlight-color: transparent;
+}
+.tool-tab .num { color: var(--yellow); font-size: 0.65rem; font-weight: 700; }
+.tool-tab:hover { border-color: rgba(205,254,113,0.4); }
+.tool-tab:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }
+.tool-tab.active { background: var(--yellow); border-color: var(--yellow); color: var(--navy); }
+.tool-tab.active .num { color: var(--navy); }
+@media (min-width: 900px) {
+  .tool-tabs { display: grid; grid-template-columns: repeat(5, 1fr); margin: 0 0 3rem; padding: 0; overflow: visible; }
+  .tool-tab { border-radius: 0.75rem; white-space: normal; text-align: center; }
+}
+.tool-panel { display: none; }
+.tool-panel.active { display: block; animation: toolIn 0.35s ease; }
+@keyframes toolIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .tool-panel.active { animation: none; } }
+.tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.75rem; align-items: center; }
+.tool-image { order: -1; }
+@media (min-width: 900px) {
+  .tool-grid { grid-template-columns: 1fr 1fr; gap: 4rem; }
+  .tool-image { order: 0; }
+}
+.tool-badge { display: flex; align-items: center; gap: 0.5rem; font-size: 0.7rem; margin-bottom: 1rem; }
+.tool-badge .num { color: var(--yellow); font-weight: 700; }
+.tool-badge .dot { color: rgba(255,255,255,0.3); }
+.tool-badge .name { color: var(--yellow); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+.tool-text h2 { font-size: clamp(1.4rem, 3.5vw, 2.5rem); line-height: 1.15; margin-bottom: 1rem; }
+.tool-text p { color: rgba(255,255,255,0.55); font-size: 0.9rem; line-height: 1.7; margin-bottom: 1.5rem; }
+.tool-text .divider { width: 4rem; height: 1px; background: rgba(255,255,255,0.1); margin-bottom: 1.25rem; }
+.tool-points { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+.tool-points li { display: flex; align-items: flex-start; gap: 0.75rem; font-size: 0.875rem; font-weight: 600; color: #fff; }
+.tool-points li svg { flex-shrink: 0; margin-top: 2px; }
+.tool-image { position: relative; aspect-ratio: 4/3; border-radius: 1rem; overflow: hidden; background: var(--navy); border: 1px solid rgba(255,255,255,0.06); }
+.tool-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Performance Data */
+.perf-grid {
+  display: grid; grid-template-columns: 1fr; gap: 3rem; align-items: center;
+}
+@media (min-width: 1024px) { .perf-grid { grid-template-columns: 340px 1fr; gap: 3.5rem; } }
+.perf-cards { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+@media (min-width: 640px) { .perf-cards { grid-template-columns: 1fr 1fr; } }
+.perf-card {
+  background: #fff; border-radius: 1rem; padding: 1.25rem;
+  color: var(--navy); transition: all 0.3s; cursor: default;
+}
+.perf-card:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(205,254,113,0.12); }
+.perf-card-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.perf-card-header h4 { font-size: 0.8rem; font-weight: 700; color: var(--navy); }
+.perf-card-header svg { color: rgba(19,38,68,0.3); }
+.perf-labels { display: flex; justify-content: space-between; font-size: 0.7rem; color: rgba(19,38,68,0.5); margin-bottom: 0.25rem; }
+.perf-values { display: flex; justify-content: space-between; font-size: 1.1rem; font-weight: 800; color: var(--navy); margin-bottom: 1rem; }
+.perf-bars { display: flex; gap: 0.75rem; align-items: flex-end; height: 3.5rem; margin-bottom: 0.75rem; }
+.perf-bars .bar { flex: 1; border-radius: 4px 4px 0 0; }
+.perf-bars .bar-l { background: #3b82f6; }
+.perf-bars .bar-r { background: #f59e0b; }
+.perf-asym {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 0.75rem; border-top: 1px solid rgba(19,38,68,0.08);
+  font-size: 0.65rem; color: rgba(19,38,68,0.45);
+}
+
+/* Lime sections */
+.bg-lime { background: var(--yellow); color: var(--navy); }
+.bg-lime .eyebrow { color: var(--navy); opacity: .75; }
+.bg-lime .section-title, .bg-lime .section-title span { color: var(--navy); }
+.bg-lime .usp-card { background: var(--navy); border-color: transparent; }
+.bg-lime .usp-card:hover { border-color: var(--navy-mid); transform: translateY(-3px); }
+.bg-lime .usp-icon { background: rgba(205,254,113,0.14); color: var(--yellow); }
+.footer-cta h2, .footer-cta h2 span { color: var(--navy) !important; }
+.footer-cta .btn-primary, .footer-cta .btn-primary:visited { background: var(--navy) !important; color: #fff !important; border: 0; }
+.footer-cta .btn-primary:hover { background: var(--navy-dark) !important; transform: translateY(-2px); }
+
+/* Why Stance */
+.usp-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+@media (min-width: 600px) { .usp-grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1024px) { .usp-grid { grid-template-columns: repeat(4, 1fr); gap: 1.25rem; } }
+.usp-card { background: var(--navy-mid); border: 1px solid rgba(255,255,255,0.06); border-radius: 1rem; padding: 1.75rem 1.5rem; transition: border-color .3s, transform .3s; }
+.usp-card:hover { border-color: rgba(205,254,113,0.35); transform: translateY(-2px); }
+.usp-icon { width: 3rem; height: 3rem; border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; background: rgba(205,254,113,0.12); color: var(--yellow); margin-bottom: 1.1rem; }
+.usp-card h3 { font-size: 1rem; line-height: 1.3; color: #fff; margin-bottom: 0.5rem; }
+.usp-card p { font-size: 0.85rem; line-height: 1.6; color: rgba(255,255,255,0.55); }
+
+/* How It Works - booking to rehab flow */
+.flow { list-style: none; position: relative; display: flex; flex-direction: column; gap: 0; max-width: 28rem; margin: 0 auto; }
+.flow-step { position: relative; display: flex; align-items: center; gap: 1.25rem; padding-bottom: 1.75rem; }
+.flow-step::before {
+  content: ''; position: absolute; left: 1.75rem; top: 3.5rem; bottom: 0; width: 2px; transform: translateX(-50%);
+  background: linear-gradient(var(--yellow), rgba(205,254,113,0.25));
+}
+.flow-step.flow-end { padding-bottom: 0; }
+.flow-step.flow-end::before { display: none; }
+.flow-dot {
+  flex: 0 0 3.5rem; width: 3.5rem; height: 3.5rem; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(rgba(205,254,113,0.12), rgba(205,254,113,0.12)), var(--navy-dark); border: 1.5px solid rgba(205,254,113,0.5); color: var(--yellow);
+  position: relative; z-index: 1; transition: all 0.3s;
+}
+.flow-end .flow-dot { background: var(--yellow); color: var(--navy); border-color: var(--yellow); }
+.flow-step h4 { font-size: 0.95rem; line-height: 1.3; color: #fff; }
+.flow-step:hover .flow-dot { background: var(--yellow); color: var(--navy); transform: scale(1.06); }
+@media (min-width: 768px) {
+  .flow { flex-direction: row; max-width: none; }
+  .flow-step { flex: 1; flex-direction: column; text-align: center; gap: 1rem; padding: 0 0.5rem; align-items: center; }
+  .flow-step::before { left: 50%; right: -50%; top: 1.75rem; bottom: auto; width: auto; height: 2px; transform: none; background: linear-gradient(90deg, var(--yellow), rgba(205,254,113,0.25)); }
+  .flow-step h4 { font-size: 0.85rem; }
+}
+
+/* Mobile polish */
+html, body { overflow-x: hidden; }
+input, select, textarea { font-size: 16px; }
+button, .btn, input[type=submit] { min-height: 48px; }
+.faq-q, .faq-item button { min-height: 48px; }
+
+/* Who Is It For */
+.audience-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+@media (min-width: 640px) { .audience-grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1024px) { .audience-grid { grid-template-columns: repeat(4, 1fr); } }
+.audience-card {
+  background: var(--navy-mid); border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 1rem; padding: 2rem 1.5rem;
+  transition: border-color 0.3s, transform 0.3s;
+}
+.audience-card:hover { border-color: rgba(205,254,113,0.3); transform: translateY(-2px); }
+.audience-icon {
+  width: 2.5rem; height: 2.5rem; border-radius: 0.75rem;
+  background: rgba(205,254,113,0.1);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 1.25rem;
+}
+.audience-card h4 { font-size: 1rem; margin-bottom: 0.625rem; }
+.audience-card p { font-size: 0.825rem; color: rgba(255,255,255,0.5); line-height: 1.6; }
+
+/* Testimonials */
+.t-title { text-align: center; margin-bottom: 3.5rem; }
+.t-track { display: flex; gap: 1.5rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 3.5rem 0.5rem 1rem; margin: -2rem -0.5rem 0; -webkit-overflow-scrolling: touch; }
+.t-track::-webkit-scrollbar { display: none; }
+.t-card {
+  position: relative; flex: 0 0 85%; scroll-snap-align: center;
+  background: #2f2a66; border-radius: 1.5rem;
+  padding: 3.25rem 1.75rem 1.75rem; display: flex; flex-direction: column;
+  transform: skewX(-4deg); transform-origin: center;
+}
+.t-card > * { transform: skewX(4deg); }
+@media (min-width: 700px) { .t-card { flex-basis: calc(50% - 0.75rem); } }
+@media (min-width: 1024px) { .t-card { flex-basis: calc(33.333% - 1rem); } }
+.t-avatar { position: absolute; top: -2.75rem; left: 1.5rem; width: 6rem; height: 6rem; border-radius: 50%; overflow: hidden; background: #111; box-shadow: 0 8px 24px rgba(0,0,0,.4); z-index: 2; }
+.t-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.t-quote { position: absolute; top: -2.5rem; left: 7.25rem; z-index: 1; }
+.t-text { font-size: 0.9rem; line-height: 1.65; font-style: italic; font-weight: 600; color: rgba(255,255,255,0.78); margin-bottom: 1.75rem; flex: 1; padding: 0 0.5rem; }
+.t-author { padding: 0 0.5rem; }
+.t-author h3 { font-family: var(--font-heading); font-size: 1.05rem; color: #fff; margin-bottom: 0.4rem; }
+.t-author p { font-size: 0.75rem; font-weight: 600; line-height: 1.6; color: rgba(255,255,255,0.65); }
+.t-nav { display: flex; justify-content: center; gap: 1rem; margin-top: 2rem; }
+.t-btn { width: 3.5rem; height: 3.5rem; border-radius: 50%; border: 0; background: var(--navy-mid); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: background .25s; }
+.t-btn:hover { background: #24457a; }
+.t-btn:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }
+
+/* FAQ */
+.faq-list { max-width: 800px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid rgba(255,255,255,0.08); }
+.faq-q {
+  width: 100%; padding: 1.25rem 0;
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  background: none; border: none; cursor: pointer;
+  font-family: var(--font-body); font-weight: 600; font-size: 0.95rem;
+  color: #fff; text-align: left; line-height: 1.4;
+}
+.faq-q svg { flex-shrink: 0; transition: transform 0.3s; color: var(--yellow); }
+.faq-item.open .faq-q svg { transform: rotate(45deg); }
+.faq-a {
+  max-height: 0; overflow: hidden; transition: max-height 0.35s ease, padding 0.35s;
+  font-size: 0.875rem; color: rgba(255,255,255,0.55); line-height: 1.7;
+}
+.faq-item.open .faq-a { max-height: 300px; padding-bottom: 1.25rem; }
+
+/* Footer CTA */
+.footer-cta { text-align: center; }
+.footer-cta h2 { font-size: clamp(1.75rem, 4vw, 2.75rem); line-height: 1.15; margin: 0 auto 2rem; max-width: 20ch; }
+.final-cta { padding: 5rem 0; }
+.footer-cta .btn-primary { font-size: 0.95rem; padding: 0.875rem 2.5rem; min-height: 48px; }
+.footer-cta p { max-width: 480px; margin: 0 auto 0.75rem; color: rgba(255,255,255,0.6); font-size: 1rem; }
+.footer-cta .coming { color: var(--yellow); font-weight: 700; font-size: 1rem; margin-bottom: 2rem; }
+
+.site-footer { border-top: 1px solid rgba(255,255,255,0.06); padding: 4rem 0 2rem; }
+.footer-grid { display: grid; grid-template-columns: 1fr; gap: 2.5rem; }
+@media (min-width: 640px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1024px) { .footer-grid { grid-template-columns: 1.2fr 1fr 1fr 1fr; gap: 2rem; } }
+.footer-brand p { color: rgba(255,255,255,0.6); line-height: 1.6; max-width: 340px; margin-bottom: 1.5rem; }
+.footer-social { display: flex; gap: 0.75rem; }
+.footer-social a { width: 44px; height: 44px; border-radius: 9999px; border: 1px solid rgba(255,255,255,0.2); display: inline-flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.75); transition: border-color 0.2s, color 0.2s; }
+.footer-social a:hover { border-color: var(--yellow); color: var(--yellow); }
+.footer-col h4 { font-size: 1.25rem; color: var(--yellow); margin-bottom: 1.25rem; }
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+.site-footer a { color: rgba(255,255,255,0.6); }
+.footer-col a { font-weight: 600; }
+.site-footer a:hover { color: var(--yellow); }
+.site-footer a:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; border-radius: 4px; }
+.footer-copy { border-top: 1px solid rgba(255,255,255,0.08); margin-top: 3rem; padding-top: 1.5rem; text-align: center; font-size: 0.85rem; color: rgba(255,255,255,0.45); }
+
+/* Our Centres */
+#centres.section { padding: 3rem 0; }
+.centres-head { text-align: center; margin-bottom: 1.75rem; }
+.centres-head .section-title { margin-bottom: 0; }
+.centres-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; align-items: start; }
+@media (min-width: 1024px) { .centres-grid { grid-template-columns: 300px 1fr; gap: 2.5rem; } }
+.centre-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+@media (max-width: 1023px) {
+  .centre-list { flex-direction: row; overflow-x: auto; padding-bottom: 0.25rem; scrollbar-width: none; }
+  .centre-list::-webkit-scrollbar { display: none; }
+  .centre-list li { flex: 0 0 auto; }
+}
+.centre-tab {
+  width: 100%; min-height: 44px; text-align: left; cursor: pointer; white-space: nowrap;
+  display: flex; align-items: center; padding: 0.7rem 1.25rem; border-radius: 0.875rem;
+  background: transparent; border: 1px solid rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.75); font-family: var(--font-body); font-weight: 600; font-size: 0.95rem;
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+.centre-tab:hover { border-color: rgba(205,254,113,0.4); color: #fff; }
+.centre-tab:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }
+.centre-tab[aria-selected="true"] { background: var(--navy-mid); border-color: rgba(205,254,113,0.4); color: #fff; }
+.centre-panel[hidden] { display: none; }
+.centre-panel { display: flex; flex-direction: column; gap: 1.25rem; }
+.centre-info { display: grid; grid-template-columns: 1fr; gap: 1rem; align-items: end; }
+@media (min-width: 1200px) { .centre-info { grid-template-columns: 1fr auto; gap: 2rem; } }
+.centre-info h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+.centre-info address { font-style: normal; font-size: 0.95rem; line-height: 1.6; color: rgba(255,255,255,0.75); max-width: 560px; }
+.centre-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.centre-actions a { padding: 0.65rem 1.5rem; }
+.centre-map { display: block; border-radius: 1rem; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); transition: border-color 0.2s; }
+.centre-map:hover { border-color: rgba(205,254,113,0.4); }
+.centre-map:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; }
+.centre-map img { width: 100%; height: clamp(220px, calc(100vh - 470px), 400px); object-fit: cover; }
+@media (max-width: 1023px) { .centre-map img { height: auto; aspect-ratio: 25 / 11; } }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar" aria-label="Main">
+  <div class="container nav-wrap">
+    <a href="https://www.stance.health" class="navbar-logo" aria-label="Stance Health home">
+      <img src="/assets/images/hebbal/hebbal-01-9e02f9f097.png" alt="Stance Health">
+    </a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="nav-menu" id="navMenu">
+      <ul class="nav-links">
+        <li><a href="https://www.stance.health/about">About</a></li>
+        <li><a href="https://www.stance.health/conditions">Conditions</a></li>
+        <li><a href="https://www.stance.health/services">Services</a></li>
+        <li><a href="https://www.stance.health/assessment">Assessment</a></li>
+        <li class="nav-more">
+          <button type="button" class="nav-more-btn" id="navMoreBtn" aria-expanded="false" aria-controls="navMoreList">More <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav-more-list" id="navMoreList">
+            <li><a href="https://www.stance.health/philosophy">Philosophy</a></li>
+            <li><a href="https://www.stance.health/locations">Locations</a></li>
+            <li><a href="https://www.stance.health/blog">Blog</a></li>
+            <li><a href="https://www.stance.health/resources">Resources</a></li>
+            <li><a href="https://www.stance.health/partners">Partner With Us</a></li>
+          </ul>
+        </li>
+      </ul>
+      <div class="navbar-cta">
+        <a href="#waitlist" class="btn-primary">Join Waitlist</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- 1. Hero with Video -->
+<section class="hero" id="top">
+  <div class="hero-video">
+    <video muted autoplay loop playsinline preload="auto">
+      <source src="https://stance-development-upload.s3.us-east-1.amazonaws.com/stance-health/images/hero_assessment.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-gradient"></div>
+  <div class="container-lg">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <h1>
+          <span class="h1-seg">Stance Health</span><br class="br-m"> <span class="h1-seg">is</span><br class="br-d"> <span class="h1-seg">coming to</span><br class="br-m"> <span class="h1-seg h1-hl">Hebbal</span>
+        </h1>
+        <a href="#waitlist" class="btn-primary hero-cta">Join the Waitlist</a>
+        <div class="hero-trust">
+          <p class="hero-trust-label">Trusted care, proven results</p>
+          <ul class="hero-trust-list">
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>6 centres across Bengaluru</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>4,800+ patients treated</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg><span>68,000+ sessions delivered</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg><span>4.9/5 from 1,200+ reviews</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Testimonials -->
+<section class="section bg-navy" id="testimonials">
+  <div class="container-lg">
+    <h2 class="section-title t-title">What Our <span>Patients Say</span></h2>
+    <div class="t-track" id="tTrack" tabindex="0" aria-label="Patient testimonials"><article class="t-card"><div class="t-avatar"><img src="/assets/images/hebbal/hebbal-02-a2f9f34c37.png" alt="Ritura Biswas" loading="lazy"></div><svg class="t-quote" width="46" height="36" viewBox="0 0 46 36" aria-hidden="true"><path fill="#cdfe71" d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 4-9 9h9v19zm25 0V20C25 8 32 1 44 0v8c-6 1-9 4-9 9h9v19z"/></svg><p class="t-text">“I tore through an ACL, surgery 6 months ago and have worked with multiple people to get back to action. The thoroughness of assessment and knowledgeable consultation with the Physio at Stance helped me to understand the underlying issues which helped me to plan my recovery better.”</p><div class="t-author"><h3>Ritura Biswas</h3><p>Fintech Growth Lead<br>ACL &amp; Meniscus Surgery</p></div></article><article class="t-card"><div class="t-avatar"><img src="/assets/images/hebbal/hebbal-03-6df4a9d4ec.png" alt="Anuj Jindal" loading="lazy"></div><svg class="t-quote" width="46" height="36" viewBox="0 0 46 36" aria-hidden="true"><path fill="#cdfe71" d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 4-9 9h9v19zm25 0V20C25 8 32 1 44 0v8c-6 1-9 4-9 9h9v19z"/></svg><p class="t-text">“After dealing with prolonged back pain for years, I had the opportunity of visiting Stance where I received a comprehensive assessment of my spinal condition. The transparent diagnosis and data-based assessments provided a series of relief to upkeep my rehab goals.”</p><div class="t-author"><h3>Anuj Jindal</h3><p>SVP MediAssist<br>Chronic Back Pain</p></div></article><article class="t-card"><div class="t-avatar"><img src="/assets/images/hebbal/hebbal-04-a86184d9f9.png" alt="Nikhil Thard" loading="lazy"></div><svg class="t-quote" width="46" height="36" viewBox="0 0 46 36" aria-hidden="true"><path fill="#cdfe71" d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 4-9 9h9v19zm25 0V20C25 8 32 1 44 0v8c-6 1-9 4-9 9h9v19z"/></svg><p class="t-text">“After consulting with the physios at Stance, they reassured me that I was undergoing progress and worked all my problems out. They explained the process of treatment and care enabled me to gain immense confidence in my abilities.”</p><div class="t-author"><h3>Nikhil Thard</h3><p>Chairman Edifice Labs<br>Low Back Pain</p></div></article><article class="t-card"><div class="t-avatar"><img src="/assets/images/hebbal/hebbal-05-ca5b007831.png" alt="Divyanshu" loading="lazy"></div><svg class="t-quote" width="46" height="36" viewBox="0 0 46 36" aria-hidden="true"><path fill="#cdfe71" d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 4-9 9h9v19zm25 0V20C25 8 32 1 44 0v8c-6 1-9 4-9 9h9v19z"/></svg><p class="t-text">“The team at Stance helped with a thorough assessment of my body to understand the right exercise programme, creating personalised plans that significantly improved my athletic performance.”</p><div class="t-author"><h3>Divyanshu</h3><p>Founder Glam+<br>Health Enthusiast</p></div></article><article class="t-card"><div class="t-avatar"><img src="/assets/images/hebbal/hebbal-06-51adeb8ece.png" alt="Ashish Lingamneni" loading="lazy"></div><svg class="t-quote" width="46" height="36" viewBox="0 0 46 36" aria-hidden="true"><path fill="#cdfe71" d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 4-9 9h9v19zm25 0V20C25 8 32 1 44 0v8c-6 1-9 4-9 9h9v19z"/></svg><p class="t-text">“Stance’s approach to sports rehabilitation is exceptional. Their expertise in biomechanics and movement analysis helped me return to peak performance.”</p><div class="t-author"><h3>Ashish Lingamneni</h3><p>Marketing Leader<br>Basketball Enthusiast</p></div></article><article class="t-card"><div class="t-avatar"><img src="/assets/images/hebbal/hebbal-07-9c670bde61.png" alt="Aastha Gupta" loading="lazy"></div><svg class="t-quote" width="46" height="36" viewBox="0 0 46 36" aria-hidden="true"><path fill="#cdfe71" d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 4-9 9h9v19zm25 0V20C25 8 32 1 44 0v8c-6 1-9 4-9 9h9v19z"/></svg><p class="t-text">“The detailed assessment gave me a clear understanding of my knee condition. The personalised rehab programme has dramatically reduced my pain.”</p><div class="t-author"><h3>Aastha Gupta</h3><p>Adobe Digital Experience Architect<br>Anterior Knee Pain</p></div></article></div>
+    <div class="t-nav">
+      <button type="button" class="t-btn" id="tPrev" aria-label="Previous testimonial"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button type="button" class="t-btn" id="tNext" aria-label="Next testimonial"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Waitlist -->
+<section class="section bg-dark waitlist-sec" id="waitlist">
+  <div class="container-lg">
+    <div class="waitlist-wrap">
+      <div class="waitlist-copy">
+        <h2 class="section-title">Be the first to know about <span>Hebbal</span></h2>
+        <p>Join the waitlist for updates on our upcoming Hebbal centre.</p>
+      </div>
+        <div class="waitlist-card waitlist-card--inline">
+          <div id="form-view">
+            <div class="form-error-global" id="globalError">Something went wrong. Please try again.</div>
+            <form id="waitlistForm" novalidate>
+              <div class="form-group" id="nameGroup">
+                <label for="userName">Name *</label>
+                <input type="text" id="userName" name="name" placeholder="Your name" required autocomplete="name">
+                <div class="error-msg" id="nameError">Please enter your name.</div>
+              </div>
+              <div class="form-group" id="phoneGroup">
+                <label for="userPhone">Phone Number *</label>
+                <input type="tel" id="userPhone" name="phone" placeholder="10-digit mobile no." required maxlength="10" inputmode="numeric" autocomplete="tel">
+                <div class="error-msg" id="phoneError">Please enter a valid 10-digit mobile number.</div>
+              </div>
+              <button type="submit" class="form-submit" id="submitBtn">Join the Waitlist</button>
+            </form>
+          </div>
+          <div class="form-success" id="successView">
+            <div class="check-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#cdfe71" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            </div>
+            <h4>You’re on the list!</h4>
+            <p>We’ll keep you updated on our Hebbal launch.</p>
+          </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Who Is It For -->
+<section class="section bg-navy">
+  <div class="container-lg">
+    <div style="text-align:center; margin-bottom:3rem;">
+      <h2 class="section-title">Built for <span>Every Body in Motion</span></h2>
+    </div>
+    <div class="audience-grid">
+      <div class="audience-card">
+        <div class="audience-icon">
+          <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="#cdfe71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M12 12h.01"/></svg>
+        </div>
+        <h4>Desk-Job Professionals</h4>
+        <p>Address everyday aches, stiffness and movement limitations associated with prolonged sitting and sedentary routines.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-icon">
+          <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="#cdfe71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
+        </div>
+        <h4>Recovering from Injury</h4>
+        <p>Get a better understanding of your movement and physical capabilities, with a structured approach to rehabilitation and recovery.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-icon">
+          <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="#cdfe71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 2 2 4-4"/></svg>
+        </div>
+        <h4>Runners &amp; Gym-Goers</h4>
+        <p>Train smarter, understand your movement patterns and address limitations that may affect your training and fitness goals.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-icon">
+          <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="#cdfe71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        </div>
+        <h4>Athletes</h4>
+        <p>Understand your movement, identify performance gaps and work towards improving strength, efficiency and sport-specific performance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Why Stance Health -->
+<section class="section bg-lime" id="why-stance">
+  <div class="container-lg">
+    <div style="text-align:center; margin-bottom:2.5rem;">
+      <p class="eyebrow">Why Stance Health?</p>
+      <h2 class="section-title">Your Body Deserves <span>More Than a Quick Fix.</span></h2>
+    </div>
+    <div class="usp-grid"><div class="usp-card"><div class="usp-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div><h3>Expert-led physiotherapy</h3><p>Care from experienced clinicians who guide every step.</p></div><div class="usp-card"><div class="usp-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></div><h3>Personalised treatment plans</h3><p>A plan built around your body, goals and lifestyle.</p></div><div class="usp-card"><div class="usp-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><h3>Focus on identifying root causes</h3><p>We look beyond the pain to find what is driving it.</p></div><div class="usp-card"><div class="usp-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></div><h3>Recovery, strength and performance under one roof</h3><p>From rehab to peak performance, all in one place.</p></div></div>
+  </div>
+</section>
+
+<!-- 6. Assessment Tools -->
+<section class="section bg-dark" id="tools">
+  <div class="container-lg">
+    <p class="eyebrow tools-eyebrow">Our Assessment Tools</p>
+    <div class="tool-tabs" role="tablist" aria-label="Assessment tools"><button class="tool-tab active" role="tab" id="tab-forceframe" aria-controls="panel-forceframe" aria-selected="true" tabindex="0" data-tool="forceframe"><span class="num">01</span><span class="lbl">VALD ForceFrame</span></button><button class="tool-tab" role="tab" id="tab-forcedecks" aria-controls="panel-forcedecks" aria-selected="false" tabindex="-1" data-tool="forcedecks"><span class="num">02</span><span class="lbl">VALD ForceDecks</span></button><button class="tool-tab" role="tab" id="tab-dynamo" aria-controls="panel-dynamo" aria-selected="false" tabindex="-1" data-tool="dynamo"><span class="num">03</span><span class="lbl">VALD DynaMo</span></button><button class="tool-tab" role="tab" id="tab-output" aria-controls="panel-output" aria-selected="false" tabindex="-1" data-tool="output"><span class="num">04</span><span class="lbl">Output Sports Sensors</span></button><button class="tool-tab" role="tab" id="tab-smartspeed" aria-controls="panel-smartspeed" aria-selected="false" tabindex="-1" data-tool="smartspeed"><span class="num">05</span><span class="lbl">VALD SmartSpeed</span></button></div>
+    <div class="tool-stage">
+<div class="tool-panel active" id="panel-forceframe" role="tabpanel" aria-labelledby="tab-forceframe"><div class="tool-grid">
+        <div class="tool-text">
+          <div class="tool-badge"><span class="num">01</span><span class="dot">&middot;</span><span class="name">VALD ForceFrame</span></div>
+          <h2>Measure Strength and Identify Imbalances</h2>
+          <p>ForceFrame gives our team objective measurements of strength across major joints and muscle groups. This allows us to identify weaknesses and side-to-side imbalances, personalise your treatment and show you how your strength is improving over time.</p>
+          <div class="divider"></div>
+          <ul class="tool-points">
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Joint-specific strength measurement</li>
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Immediate left-to-right comparison</li>
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Repeatable positions for future reassessment</li>
+          </ul>
+        </div>
+        <div class="tool-image">
+          <img src="/assets/images/hebbal/hebbal-08-e86e3de85d.jpg" alt="VALD ForceFrame strength assessment">
+        </div>
+      </div></div>
+<div class="tool-panel" id="panel-forcedecks" role="tabpanel" aria-labelledby="tab-forcedecks" hidden><div class="tool-grid">
+        <div class="tool-text">
+          <div class="tool-badge"><span class="num">02</span><span class="dot">&middot;</span><span class="name">VALD ForceDecks</span></div>
+          <h2>Understand Power, Balance and Movement</h2>
+          <p>By analysing how you jump, land, balance and absorb force, ForceDecks helps our team identify movement strategies that may limit your recovery or performance. You receive a clearer understanding of your capabilities and a progression plan based on measurable results.</p>
+          <div class="divider"></div>
+          <ul class="tool-points">
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Jump height, force and power</li>
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Landing symmetry and balance</li>
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Load absorption and weight distribution</li>
+          </ul>
+        </div>
+        <div class="tool-image">
+          <img src="/assets/images/hebbal/hebbal-09-23e1f684b4.jpg" alt="VALD ForceDecks balance and power assessment">
+        </div>
+      </div></div>
+<div class="tool-panel" id="panel-dynamo" role="tabpanel" aria-labelledby="tab-dynamo" hidden><div class="tool-grid">
+        <div class="tool-text">
+          <div class="tool-badge"><span class="num">03</span><span class="dot">&middot;</span><span class="name">VALD DynaMo</span></div>
+          <h2>Pinpoint Muscle Weaknesses</h2>
+          <p>Portable strength testing with Dynamo enables our team to assess specific muscles and joints wherever targeted testing is required. The results help us focus your treatment on the areas that need the most attention and demonstrate whether those areas are becoming stronger.</p>
+          <div class="divider"></div>
+          <ul class="tool-points">
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Push and pull strength tests</li>
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Grip strength measurement</li>
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Portable, targeted testing</li>
+          </ul>
+        </div>
+        <div class="tool-image">
+          <img src="/assets/images/hebbal/hebbal-10-f1acf15cc7.jpg" alt="VALD DynaMo portable muscle testing">
+        </div>
+      </div></div>
+<div class="tool-panel" id="panel-output" role="tabpanel" aria-labelledby="tab-output" hidden><div class="tool-grid">
+        <div class="tool-text">
+          <div class="tool-badge"><span class="num">04</span><span class="dot">&middot;</span><span class="name">Output Sports Sensors</span></div>
+          <h2>Personalise Training Intensity</h2>
+          <p>Output Sports sensors provide real-time information about movement velocity, power and exercise performance. This helps our team select appropriate loads, adjust your training intensity and progress exercises at the right time, giving you a programme that responds to your individual capabilities.</p>
+          <div class="divider"></div>
+          <ul class="tool-points">
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Movement and repetition velocity</li>
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Power measurement</li>
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Set-to-set and reassessment comparison</li>
+          </ul>
+        </div>
+        <div class="tool-image">
+          <img src="/assets/images/hebbal/hebbal-11-595cd19d9f.jpg" alt="Output Sports sensor for training intensity">
+        </div>
+      </div></div>
+<div class="tool-panel" id="panel-smartspeed" role="tabpanel" aria-labelledby="tab-smartspeed" hidden><div class="tool-grid">
+        <div class="tool-text">
+          <div class="tool-badge"><span class="num">05</span><span class="dot">&middot;</span><span class="name">VALD SmartSpeed</span></div>
+          <h2>Track Speed and Agility</h2>
+          <p>SmartSpeed timing gates accurately measure acceleration, sprint speed and change-of-direction performance. Our team uses this information to tailor speed and agility training, while helping you track progress and prepare for the real demands of your sport.</p>
+          <div class="divider"></div>
+          <ul class="tool-points">
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Sprint speed and total time</li>
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Acceleration and split times</li>
+            <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#cdfe71" fill-opacity="0.15"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#cdfe71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Selected agility and reactivity tests</li>
+          </ul>
+        </div>
+        <div class="tool-image">
+          <img src="/assets/images/hebbal/hebbal-12-f0d128a881.jpg" alt="VALD SmartSpeed timing gates for agility">
+        </div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Performance Data -->
+<section class="section bg-navy" id="performance">
+  <div class="container-lg">
+    <div class="perf-grid">
+      <div>
+        <p class="eyebrow">Objective Performance Data</p>
+        <h2 class="section-title">See exactly where <span>you stand</span></h2>
+        <p style="color:rgba(255,255,255,0.45); line-height:1.7;">Side-to-side comparisons make strength gaps easy to understand and give your clinician a clear benchmark for the next phase of your programme.</p>
+      </div>
+      <div class="perf-cards">
+        <div class="perf-card">
+          <div class="perf-card-header"><h4>Knee Flexion – Prone</h4><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg></div>
+          <div class="perf-labels"><span>Left</span><span>Right</span></div>
+          <div class="perf-values"><span>117.3 N</span><span>117.8 N</span></div>
+          <div class="perf-bars"><div class="bar bar-l" style="height:70%"></div><div class="bar bar-r" style="height:72%"></div></div>
+          <div class="perf-asym"><span>Asymmetry: 0.4% Left</span></div>
+        </div>
+        <div class="perf-card">
+          <div class="perf-card-header"><h4>Knee Extension</h4><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg></div>
+          <div class="perf-labels"><span>Left</span><span>Right</span></div>
+          <div class="perf-values"><span>325.1 N</span><span>440.2 N</span></div>
+          <div class="perf-bars"><div class="bar bar-l" style="height:55%"></div><div class="bar bar-r" style="height:85%"></div></div>
+          <div class="perf-asym"><span>Asymmetry: 26.1% Left</span></div>
+        </div>
+        <div class="perf-card">
+          <div class="perf-card-header"><h4>Ankle Plantarflexion</h4><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg></div>
+          <div class="perf-labels"><span>Left</span><span>Right</span></div>
+          <div class="perf-values"><span>607.3 N</span><span>692.4 N</span></div>
+          <div class="perf-bars"><div class="bar bar-l" style="height:72%"></div><div class="bar bar-r" style="height:88%"></div></div>
+          <div class="perf-asym"><span>Asymmetry: 12.3% Left</span></div>
+        </div>
+        <div class="perf-card">
+          <div class="perf-card-header"><h4>Hip AD/AB – 45</h4><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg></div>
+          <div class="perf-labels"><span>Left</span><span>Right</span></div>
+          <div class="perf-values"><span>234.5 N</span><span>251.8 N</span></div>
+          <div class="perf-bars"><div class="bar bar-l" style="height:78%"></div><div class="bar bar-r" style="height:85%"></div></div>
+          <div class="perf-asym"><span>Asymmetry: 6.9% Right</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. How It Works -->
+<section class="section bg-dark" id="how-it-works">
+  <div class="container-lg">
+    <div style="text-align:center; margin-bottom:3rem;">
+      <h2 class="section-title">Your Journey Towards <span>Better Movement</span> Starts Here.</h2>
+    </div>
+    <ol class="flow"><li class="flow-step"><span class="flow-dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg></span><h4>Book Your Assessment</h4></li><li class="flow-step"><span class="flow-dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><h4>First Assessment</h4></li><li class="flow-step"><span class="flow-dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><h4>Report &amp; Insights</h4></li><li class="flow-step"><span class="flow-dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></span><h4>Personalised Plan</h4></li><li class="flow-step flow-end"><span class="flow-dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><h4>Recovery Journey</h4></li></ol>
+  </div>
+</section>
+
+<!-- 9. Our Centres -->
+<section class="section bg-navy" id="centres">
+  <div class="container-lg">
+    <div class="centres-head">
+      <p class="eyebrow">Our Centres</p>
+      <h2 class="section-title">Find us in <span>Bangalore</span></h2>
+    </div>
+    <div class="centres-grid">
+      <ul class="centre-list" role="tablist" aria-label="Stance Health centres">
+      <li><button type="button" class="centre-tab" role="tab" id="tab-hebbal" aria-selected="true" aria-controls="panel-hebbal">Hebbal</button></li>
+      <li><button type="button" class="centre-tab" role="tab" id="tab-whitefield" aria-selected="false" aria-controls="panel-whitefield" tabindex="-1">Whitefield</button></li>
+      <li><button type="button" class="centre-tab" role="tab" id="tab-koramangala" aria-selected="false" aria-controls="panel-koramangala" tabindex="-1">Koramangala</button></li>
+      <li><button type="button" class="centre-tab" role="tab" id="tab-hsr-layout" aria-selected="false" aria-controls="panel-hsr-layout" tabindex="-1">HSR Layout</button></li>
+      <li><button type="button" class="centre-tab" role="tab" id="tab-indiranagar" aria-selected="false" aria-controls="panel-indiranagar" tabindex="-1">Indiranagar</button></li>
+      <li><button type="button" class="centre-tab" role="tab" id="tab-jp-nagar" aria-selected="false" aria-controls="panel-jp-nagar" tabindex="-1">JP Nagar</button></li>
+      </ul>
+      <div>
+      <div class="centre-panel" role="tabpanel" id="panel-hebbal" aria-labelledby="tab-hebbal">
+        <div class="centre-info">
+          <div>
+          <h3>Stance Health Hebbal</h3>
+          <address>4th Floor, Old No 3148, 8 & 491/1, Dasarahalli Main Rd, F Block, Sahakara Nagar, Byatarayanapura, Bangalore, Karnataka 560092</address>
+          </div>
+          <div class="centre-actions">
+            <a href="#waitlist" class="btn-primary">Join the Waitlist</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Stance%20Health%20-%20Sports%20and%20Orthopaedic%20Physiotherapy%20%7C%20Hebbal%2C%20Dasarahalli%20Main%20Rd%2C%20Sahakar%20Nagar%2C%20Bengaluru%20560092" class="btn-outline" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+        <a class="centre-map" href="https://www.google.com/maps/search/?api=1&amp;query=Stance%20Health%20-%20Sports%20and%20Orthopaedic%20Physiotherapy%20%7C%20Hebbal%2C%20Dasarahalli%20Main%20Rd%2C%20Sahakar%20Nagar%2C%20Bengaluru%20560092" target="_blank" rel="noopener" aria-label="Open the Hebbal centre in Google Maps">
+          <img src="/assets/images/hebbal/hebbal-13-d82da53ad2.webp" alt="Map of the Stance Health Hebbal centre on Dasarahalli Main Road, Sahakara Nagar" width="1000" height="440" loading="lazy">
+        </a>
+      </div>
+      <div class="centre-panel" role="tabpanel" id="panel-whitefield" aria-labelledby="tab-whitefield" hidden>
+        <div class="centre-info">
+          <div>
+          <h3>Stance Health Whitefield</h3>
+          <address>149, 4th Floor, Doddanakundi, 2nd Phase, Industrial Area Hoodi Village, KEB Colony, Industrial Area, Whitefield, Bangalore, Karnataka 560048</address>
+          </div>
+          <div class="centre-actions">
+            <a href="https://book.stance.health/stance-health?utm_source=website&amp;utm_medium=cta" class="btn-primary" target="_blank" rel="noopener">Book an Appointment</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Stance%20Health%2C%20149%2C%204th%20Floor%2C%20Doddanakundi%2C%202nd%20Phase%2C%20Industrial%20Area%20Hoodi%20Village%2C%20KEB%20Colony%2C%20Industrial%20Area%2C%20Whitefield%2C%20Bengaluru%2C%20Karnataka%20560048" class="btn-outline" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+        <a class="centre-map" href="https://www.google.com/maps/search/?api=1&amp;query=Stance%20Health%2C%20149%2C%204th%20Floor%2C%20Doddanakundi%2C%202nd%20Phase%2C%20Industrial%20Area%20Hoodi%20Village%2C%20KEB%20Colony%2C%20Industrial%20Area%2C%20Whitefield%2C%20Bengaluru%2C%20Karnataka%20560048" target="_blank" rel="noopener" aria-label="Open the Whitefield centre in Google Maps">
+          <img src="/assets/images/hebbal/hebbal-14-3fde77d20c.webp" alt="Map of the Stance Health Whitefield centre" width="1000" height="440" loading="lazy">
+        </a>
+      </div>
+      <div class="centre-panel" role="tabpanel" id="panel-koramangala" aria-labelledby="tab-koramangala" hidden>
+        <div class="centre-info">
+          <div>
+          <h3>Stance Health Koramangala</h3>
+          <address>22, 80 Feet Rd, S.T. Bed, 4th Block, Koramangala, Bangalore, Karnataka 560034</address>
+          </div>
+          <div class="centre-actions">
+            <a href="https://book.stance.health/stance-health?utm_source=website&amp;utm_medium=cta" class="btn-primary" target="_blank" rel="noopener">Book an Appointment</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Stance%20Health%2C%2022%2C%2080%20Feet%20Rd%2C%20S.T.%20Bed%2C%204th%20Block%2C%20Koramangala%2C%20Bengaluru%2C%20Karnataka%20560034" class="btn-outline" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+        <a class="centre-map" href="https://www.google.com/maps/search/?api=1&amp;query=Stance%20Health%2C%2022%2C%2080%20Feet%20Rd%2C%20S.T.%20Bed%2C%204th%20Block%2C%20Koramangala%2C%20Bengaluru%2C%20Karnataka%20560034" target="_blank" rel="noopener" aria-label="Open the Koramangala centre in Google Maps">
+          <img src="/assets/images/hebbal/hebbal-15-3e35e120d3.webp" alt="Map of the Stance Health Koramangala centre" width="1000" height="440" loading="lazy">
+        </a>
+      </div>
+      <div class="centre-panel" role="tabpanel" id="panel-hsr-layout" aria-labelledby="tab-hsr-layout" hidden>
+        <div class="centre-info">
+          <div>
+          <h3>Stance Health HSR Layout</h3>
+          <address>2nd Floor, 1555, 19th Main Rd, opp. to IOCL Fuel Station, Agara Village, 1st Sector, HSR Layout, Bangalore, Karnataka 560102</address>
+          </div>
+          <div class="centre-actions">
+            <a href="https://book.stance.health/stance-health?utm_source=website&amp;utm_medium=cta" class="btn-primary" target="_blank" rel="noopener">Book an Appointment</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Stance%20Health%2C%202nd%20Floor%2C%201555%2C%2019th%20Main%20Rd%2C%20opp.%20to%20IOCL%20Fuel%20Station%2C%20Agara%20Village%2C%201st%20Sector%2C%20HSR%20Layout%2C%20Bengaluru%2C%20Karnataka%20560102" class="btn-outline" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+        <a class="centre-map" href="https://www.google.com/maps/search/?api=1&amp;query=Stance%20Health%2C%202nd%20Floor%2C%201555%2C%2019th%20Main%20Rd%2C%20opp.%20to%20IOCL%20Fuel%20Station%2C%20Agara%20Village%2C%201st%20Sector%2C%20HSR%20Layout%2C%20Bengaluru%2C%20Karnataka%20560102" target="_blank" rel="noopener" aria-label="Open the HSR Layout centre in Google Maps">
+          <img src="/assets/images/hebbal/hebbal-16-b38cef7eca.webp" alt="Map of the Stance Health HSR Layout centre" style="object-position: 38% 40%;" width="1000" height="440" loading="lazy">
+        </a>
+      </div>
+      <div class="centre-panel" role="tabpanel" id="panel-indiranagar" aria-labelledby="tab-indiranagar" hidden>
+        <div class="centre-info">
+          <div>
+          <h3>Stance Health Indiranagar</h3>
+          <address>3rd Floor, Srinivasan Towers, ESI Hospital Road, Defence Colony, Indiranagar, Bangalore, Karnataka 560008</address>
+          </div>
+          <div class="centre-actions">
+            <a href="https://book.stance.health/stance-health?utm_source=website&amp;utm_medium=cta" class="btn-primary" target="_blank" rel="noopener">Book an Appointment</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Stance%20Health%2C%203rd%20Floor%2C%20Srinivasan%20Towers%2C%20ESI%20Hospital%20Road%2C%20Defence%20Colony%2C%20Indiranagar%2C%20Bengaluru%2C%20Karnataka%20560008" class="btn-outline" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+        <a class="centre-map" href="https://www.google.com/maps/search/?api=1&amp;query=Stance%20Health%2C%203rd%20Floor%2C%20Srinivasan%20Towers%2C%20ESI%20Hospital%20Road%2C%20Defence%20Colony%2C%20Indiranagar%2C%20Bengaluru%2C%20Karnataka%20560008" target="_blank" rel="noopener" aria-label="Open the Indiranagar centre in Google Maps">
+          <img src="/assets/images/hebbal/hebbal-17-1fccd64762.webp" alt="Map of the Stance Health Indiranagar centre" width="1000" height="440" loading="lazy">
+        </a>
+      </div>
+      <div class="centre-panel" role="tabpanel" id="panel-jp-nagar" aria-labelledby="tab-jp-nagar" hidden>
+        <div class="centre-info">
+          <div>
+          <h3>Stance Health JP Nagar</h3>
+          <address>2nd Floor, V.B.R Ruddhi, Ward No.57, 558, 9th Cross Rd, 3rd Phase, J. P. Nagar, Bangalore, Karnataka 560078</address>
+          </div>
+          <div class="centre-actions">
+            <a href="https://book.stance.health/stance-health?utm_source=website&amp;utm_medium=cta" class="btn-primary" target="_blank" rel="noopener">Book an Appointment</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Stance%20Health%2C%202nd%20Floor%2C%20V.B.R%20Ruddhi%2C%20Ward%20No.57%2C%20558%2C%209th%20Cross%20Rd%2C%203rd%20Phase%2C%20J.%20P.%20Nagar%2C%20Bengaluru%2C%20Karnataka%20560078" class="btn-outline" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+        <a class="centre-map" href="https://www.google.com/maps/search/?api=1&amp;query=Stance%20Health%2C%202nd%20Floor%2C%20V.B.R%20Ruddhi%2C%20Ward%20No.57%2C%20558%2C%209th%20Cross%20Rd%2C%203rd%20Phase%2C%20J.%20P.%20Nagar%2C%20Bengaluru%2C%20Karnataka%20560078" target="_blank" rel="noopener" aria-label="Open the JP Nagar centre in Google Maps">
+          <img src="/assets/images/hebbal/hebbal-18-f806a65580.webp" alt="Map of the Stance Health JP Nagar centre" width="1000" height="440" loading="lazy">
+        </a>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. FAQ -->
+<section class="section bg-dark" id="faq">
+  <div class="container-lg">
+    <div style="text-align:center; margin-bottom:2.5rem;">
+      <h2 class="section-title"><span>Frequently Asked</span> Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" type="button">What is an objective movement assessment?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-a">An objective movement assessment evaluates how your body moves using clinical evaluation methods and appropriate assessment tools. It helps identify movement limitations, strength imbalances and areas that may need attention.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Who should get a movement assessment?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-a">Anyone looking to understand their movement better can benefit from an assessment. This includes athletes, runners, gym-goers, people recovering from injuries and individuals experiencing everyday pain or stiffness.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Do I need to be injured to book an assessment?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-a">No. You don’t need to be injured to get assessed. An assessment can also help you understand your current movement capabilities, establish a baseline and identify areas to work on for better performance.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">What happens during my first assessment?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-a">Your first assessment typically involves understanding your concerns, activity levels and goals, followed by relevant clinical, movement, strength and mobility evaluations. The exact assessment will depend on your individual needs.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Will I receive a report after my assessment?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-a">Your assessment findings can help you understand your movement patterns, current limitations and areas that may need improvement. The team will explain the relevant findings and discuss the next steps with you.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">How is my personalised recovery plan created?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-a">Your plan is developed based on your assessment findings, individual goals, physical capabilities and clinical requirements. It may include physiotherapy, strength and conditioning, mobility work and other relevant interventions.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Can I track my progress over time?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-a">Yes. Follow-up assessments can help evaluate changes in relevant movement and performance parameters, allowing your team to review progress and adjust your programme when needed.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Where is Stance Health’s new centre located?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="faq-a">Stance Health is bringing its assessment-led physiotherapy and performance approach to Hebbal, Bengaluru. Join our waitlist or get in touch with our team to know more about the centre and book your assessment.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. Final CTA -->
+<section class="section bg-lime final-cta">
+  <div class="container-lg">
+    <div class="footer-cta">
+      <h2>Move Better. Recover Smarter. Perform Stronger.</h2>
+      <a href="#waitlist" class="btn-primary">Join the Waitlist</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer bg-dark">
+  <div class="container-lg">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="https://www.stance.health" class="footer-logo" aria-label="Stance Health home"><img src="/assets/images/hebbal/hebbal-01-9e02f9f097.png" alt="Stance Health"></a>
+        <p>Evidence-backed Orthopaedic Rehab, where Medical Science &amp; Technology are tailored for your performance and recovery.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/stance.health" target="_blank" rel="noopener" aria-label="Stance Health on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://linkedin.com/company/stancehealth" target="_blank" rel="noopener" aria-label="Stance Health on LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm3.3 7.2H5v8.3h2.3v-8.3ZM6.15 6.3a1.35 1.35 0 1 0 0 2.7 1.35 1.35 0 0 0 0-2.7ZM19 13.6c0-2.3-1.2-3.6-3.1-3.6-1.4 0-2.1.8-2.4 1.3v-1.1h-2.3v8.3h2.3v-4.4c0-1.1.4-1.9 1.4-1.9s1.3.8 1.3 1.9v4.4H19v-4.9Z"/></svg></a>
+          <a href="https://www.facebook.com/p/Stance-Health-61560825009195/" target="_blank" rel="noopener" aria-label="Stance Health on Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1h-4.6v-7h2.4l.4-2.8h-2.8V9.4c0-.8.2-1.4 1.4-1.4h1.5V5.5c-.3 0-1.1-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2H9.3V14h2.5v7H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>About Us</h4>
+        <ul>
+          <li><a href="https://www.stance.health">Home</a></li>
+          <li><a href="https://www.stance.health/about">About Us</a></li>
+          <li><a href="https://www.stance.health/philosophy">Philosophy</a></li>
+          <li><a href="https://www.stance.health/partners">Partner With Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Other Links</h4>
+        <ul>
+          <li><a href="https://www.stance.health/locations">Locations</a></li>
+          <li><a href="https://www.stance.health/conditions">Conditions We Treat</a></li>
+          <li><a href="https://www.stance.health/services">Services</a></li>
+          <li><a href="https://www.stance.health/blog">Blog</a></li>
+          <li><a href="https://www.stance.health/resources">Resources</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Policies</h4>
+        <ul>
+          <li><a href="https://www.stance.health/privacy-policy">Privacy Policy</a></li>
+          <li><a href="https://www.stance.health/terms-and-conditions">Terms &amp; Conditions</a></li>
+          <li><a href="https://www.stance.health/package-validity-policy">Package Validity Policy</a></li>
+          <li><a href="https://www.stance.health/patient-consent-waiver">Patient Consent &amp; Waiver</a></li>
+          <li><a href="https://www.stance.health/doctor-disclaimer">Doctor Disclaimer</a></li>
+          <li><a href="https://www.stance.health/delete-account">Delete Account</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Stance &ndash; All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    var item = btn.parentElement;
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(function(el) { el.classList.remove('open'); });
+    if (!wasOpen) item.classList.add('open');
+  });
+});
+
+(function() {
+  var tr = document.getElementById('tTrack');
+  function step() { var c = tr.querySelector('.t-card'); return c.getBoundingClientRect().width + 24; }
+  document.getElementById('tNext').addEventListener('click', function() {
+    var end = tr.scrollLeft + tr.clientWidth >= tr.scrollWidth - 4;
+    tr.scrollTo({ left: end ? 0 : tr.scrollLeft + step(), behavior: 'smooth' });
+  });
+  document.getElementById('tPrev').addEventListener('click', function() {
+    tr.scrollTo({ left: tr.scrollLeft <= 4 ? tr.scrollWidth : tr.scrollLeft - step(), behavior: 'smooth' });
+  });
+})();
+
+(function() {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tool-tab'));
+  function activate(tab, focus) {
+    tabs.forEach(function(t) {
+      var on = t === tab;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.setAttribute('tabindex', on ? '0' : '-1');
+      var p = document.getElementById('panel-' + t.dataset.tool);
+      p.classList.toggle('active', on);
+      if (on) p.removeAttribute('hidden'); else p.setAttribute('hidden', '');
+    });
+    if (focus) tab.focus();
+    tab.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+  }
+  tabs.forEach(function(t, i) {
+    t.addEventListener('click', function() { activate(t, false); });
+    t.addEventListener('keydown', function(e) {
+      var n = null;
+      if (e.key === 'ArrowRight') n = (i + 1) % tabs.length;
+      else if (e.key === 'ArrowLeft') n = (i - 1 + tabs.length) % tabs.length;
+      else if (e.key === 'Home') n = 0;
+      else if (e.key === 'End') n = tabs.length - 1;
+      if (n !== null) { e.preventDefault(); activate(tabs[n], true); }
+    });
+  });
+})();
+
+(function() {
+  var form = document.getElementById('waitlistForm');
+  var nameInput = document.getElementById('userName');
+  var phoneInput = document.getElementById('userPhone');
+  var nameGroup = document.getElementById('nameGroup');
+  var phoneGroup = document.getElementById('phoneGroup');
+  var submitBtn = document.getElementById('submitBtn');
+  var globalError = document.getElementById('globalError');
+  var formView = document.getElementById('form-view');
+  var successView = document.getElementById('successView');
+
+  /* Replace with your deployed Google Apps Script Web App URL */
+  var SCRIPT_URL = 'YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL';
+
+  phoneInput.addEventListener('input', function() {
+    this.value = this.value.replace(/\D/g, '').slice(0, 10);
+  });
+
+  function validate() {
+    var valid = true;
+    nameGroup.classList.remove('has-error');
+    phoneGroup.classList.remove('has-error');
+    if (!nameInput.value.trim()) { nameGroup.classList.add('has-error'); valid = false; }
+    if (!/^[6-9]\d{9}$/.test(phoneInput.value.trim())) { phoneGroup.classList.add('has-error'); valid = false; }
+    return valid;
+  }
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    globalError.style.display = 'none';
+    if (!validate()) return;
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Submitting…';
+
+    var data = {
+      name: nameInput.value.trim(),
+      phone: phoneInput.value.trim(),
+      timestamp: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }),
+      source: 'Hebbal Landing Page'
+    };
+
+    fetch(SCRIPT_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    })
+    .then(function() {
+      formView.style.display = 'none';
+      successView.style.display = 'block';
+    })
+    .catch(function() {
+      globalError.style.display = 'block';
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Join the Waitlist';
+    });
+  });
+})();
+
+// Our Centres tabs
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.centre-tab'));
+  function select(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { select(tab); });
+    tab.addEventListener('keydown', function (e) {
+      var next = null;
+      if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+      if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+      if (e.key === 'Home') next = tabs[0];
+      if (e.key === 'End') next = tabs[tabs.length - 1];
+      if (next) { e.preventDefault(); select(next); next.focus(); }
+    });
+  });
+})();
+
+// Navbar: mobile menu and "More" dropdown
+(function () {
+  var toggle = document.getElementById('navToggle'), menu = document.getElementById('navMenu');
+  var moreBtn = document.getElementById('navMoreBtn'), moreList = document.getElementById('navMoreList');
+  function setMore(open) { moreList.classList.toggle('open', open); moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  moreBtn.addEventListener('click', function (e) { e.stopPropagation(); setMore(!moreList.classList.contains('open')); });
+  document.addEventListener('click', function (e) { if (!moreBtn.parentNode.contains(e.target)) setMore(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setMore(false); closeMenu(); } });
+  function closeMenu() { menu.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); toggle.setAttribute('aria-label', 'Open menu'); }
+  toggle.addEventListener('click', function () {
+    var open = !menu.classList.contains('open');
+    menu.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeMenu); });
+})();
+</script>
+
+</body>
+</html>
