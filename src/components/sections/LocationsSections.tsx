@@ -15,6 +15,7 @@ export type CentreCard = {
   phone?: string;
   mapUrl?: string;
   href?: string;
+  badge?: string;
 };
 
 export type NeighbourhoodCard = {
@@ -71,7 +72,7 @@ export function LocationCentersSection({ centres }: { centres: CentreCard[] }) {
                 <h3 className="text-lg font-bold text-white group-hover:text-[#cdfe71] transition-colors" data-preview-field={`centers[${index}].name`}>
                   {centre.name}
                 </h3>
-                <span className="text-xs px-2.5 py-1 rounded-full bg-[#cdfe71]/10 text-[#cdfe71] font-medium">Centre</span>
+                <span className="text-xs px-2.5 py-1 rounded-full bg-[#cdfe71]/10 text-[#cdfe71] font-medium">{centre.badge || "Centre"}</span>
               </div>
               <p className="text-sm text-white/50 leading-relaxed mb-4">{centre.address}</p>
               <div className="flex items-center gap-1 text-xs text-[#cdfe71]/70 group-hover:text-[#cdfe71] transition-colors">
