@@ -16,6 +16,19 @@ import TechCredibility from "@/components/lp/TechCredibility";
 import SocialProof from "@/components/lp/SocialProof";
 import FaqCta from "@/components/lp/FaqCta";
 import {
+  HebbalAudienceSection,
+  HebbalCentresSection,
+  HebbalFaqSection,
+  HebbalFinalCtaSection,
+  HebbalHeroSection,
+  HebbalHowItWorksSection,
+  HebbalPerformanceSection,
+  HebbalTestimonialsSection,
+  HebbalToolsSection,
+  HebbalWaitlistSection,
+  HebbalWhyStanceSection,
+} from "@/components/lp/HebbalSections";
+import {
   AboutCtaSection,
   AboutHeroSection,
   AboutMissionSection,
@@ -210,6 +223,28 @@ export function SectionForType({ type }: { type: string }) {
       return <SocialProof />;
     case "FaqCta":
       return <FaqCta />;
+    case "HebbalHero":
+      return <HebbalHeroSection />;
+    case "HebbalTestimonials":
+      return <HebbalTestimonialsSection />;
+    case "HebbalWaitlist":
+      return <HebbalWaitlistSection />;
+    case "HebbalAudience":
+      return <HebbalAudienceSection />;
+    case "HebbalWhyStance":
+      return <HebbalWhyStanceSection />;
+    case "HebbalTools":
+      return <HebbalToolsSection />;
+    case "HebbalPerformance":
+      return <HebbalPerformanceSection />;
+    case "HebbalHowItWorks":
+      return <HebbalHowItWorksSection />;
+    case "HebbalCentres":
+      return <HebbalCentresSection />;
+    case "HebbalFaq":
+      return <HebbalFaqSection />;
+    case "HebbalFinalCta":
+      return <HebbalFinalCtaSection />;
     case "AcademiesStats":
       return <AcademiesStatsSection />;
     case "AcademiesPartners":
